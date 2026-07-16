@@ -95,11 +95,7 @@ img{max-width:100%;display:block}
 .hero__name{font-size:clamp(2.7rem,6.2vw,4.7rem);font-weight:500;letter-spacing:-.015em;margin-bottom:1.5rem}
 .hero__thesis{font-family:"Newsreader",serif;font-size:clamp(1.3rem,2.5vw,1.85rem);line-height:1.32;font-weight:400;color:var(--ink);margin-bottom:1.4rem;max-width:35ch}
 .hero__thesis em{font-style:italic;color:var(--field)}
-.hero__lede{color:var(--ink-2);max-width:46ch;font-size:1.02rem;margin-bottom:2rem}
-.meta-strip{margin-top:clamp(2.2rem,4vw,3.4rem);border-top:1px solid var(--line);padding-top:1.5rem;display:grid;grid-template-columns:2fr 1fr 1fr;gap:clamp(1.6rem,4vw,3rem)}
-.meta-row{display:block;padding:0;border:none}
-.meta-row dt{font-family:"IBM Plex Mono",monospace;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ochre);display:block;margin-bottom:.55rem}
-.meta-row dd{margin:0;font-size:1rem;color:var(--ink);line-height:1.45}
+
 
 .hero__aside{position:relative}
 .portrait{position:relative;border:1px solid var(--line);background:var(--card);padding:8px;border-radius:3px;box-shadow:0 18px 40px -28px rgba(26,33,29,.55)}
@@ -126,7 +122,7 @@ section[id]{scroll-margin-top:calc(var(--nav-h) + 12px)}
 }
 .callout .lbl{font-family:"IBM Plex Mono",monospace;font-size:.66rem;letter-spacing:.11em;text-transform:uppercase;color:var(--stamp);display:block;margin-bottom:.55rem}
 .callout p{margin:0;font-size:.98rem;color:var(--ink)}
-.interests{margin-top:1.8rem;display:flex;flex-wrap:wrap;gap:.55rem}
+.interests{margin-top:clamp(2rem,3.5vw,2.8rem);padding-top:1.6rem;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:.6rem}
 .interest{
   font-family:"IBM Plex Mono",monospace;font-size:.72rem;letter-spacing:.05em;
   border:1px solid var(--line);background:var(--paper);color:var(--field);
@@ -253,7 +249,6 @@ details.more p{margin:.8rem 0 0;color:var(--ink-2);font-size:.97rem}
   .nav__link.is-active::after{display:none}
   .pub,.edu-item{grid-template-columns:1fr;gap:.4rem}
   .pub__yr,.edu-item .yr{font-size:.74rem}
-  .meta-strip{grid-template-columns:1fr;gap:1.2rem}
 }
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -291,7 +286,6 @@ details.more p{margin:.8rem 0 0;color:var(--ink-2);font-size:.97rem}
       <span class="eyebrow">PhD Candidate · Sociology · University of Illinois Chicago</span>
       <h1 class="hero__name">Mariia<br>Chetverikova</h1>
       <p class="hero__thesis">I study knowledge under political pressure — how <em>scholarly fields</em> remake themselves in crisis, how <em>cultural production</em> circumvents censorship, and how <em>archives</em> hold the memory of repression and resistance.</p>
-      <p class="hero__lede">My research sits at the intersection of the sociology of knowledge, global and transnational sociology, organizational sociology, and international migration — tracing how institutions and individuals renegotiate legitimacy and expertise under conditions of crisis.</p>
     </div>
     <aside class="hero__aside" data-reveal>
       <div class="portrait">
@@ -303,13 +297,6 @@ details.more p{margin:.8rem 0 0;color:var(--ink-2);font-size:.97rem}
       </div>
     </aside>
   </div>
-  <div class="wrap">
-    <dl class="meta-strip">
-      <div class="meta-row"><dt>Fields</dt><dd>Sociology of Knowledge · Organizational Sociology · Global &amp; Transnational Sociology · Sociology of Intellectuals · Sociology of Migration</dd></div>
-      <div class="meta-row"><dt>Based in</dt><dd>Chicago, Illinois</dd></div>
-      <div class="meta-row"><dt>Status</dt><dd>Dissertation in progress</dd></div>
-    </dl>
-  </div>
 </section>
 
 <!-- ABOUT NARRATIVE -->
@@ -320,19 +307,19 @@ details.more p{margin:.8rem 0 0;color:var(--ink-2);font-size:.97rem}
       <div class="about-body" data-reveal>
         <p>I am a PhD Candidate in Sociology at the University of Illinois Chicago. My dissertation examines how geopolitical shocks reshape the localized practices of academic knowledge production — publishing, teaching, hiring, admission, and collaboration.</p>
         <p>Alongside my dissertation, I teach undergraduate sociology at UIC — including Social Problems and Introduction to Sociology — and I have contributed to public sociology, most notably a community-based study of mental health crisis response in Chicago. My earlier research, on Soviet cultural production and the archives of political repression, continues to inform how I think about knowledge, memory, and the institutions that shape them.</p>
-        <div class="interests">
-          <span class="interest">Sociology of Knowledge</span>
-          <span class="interest">Organizational Sociology</span>
-          <span class="interest">Global &amp; Transnational Sociology</span>
-          <span class="interest">Sociology of Intellectuals</span>
-          <span class="interest">International Migration</span>
-          <span class="interest">Archives &amp; Memory</span>
-        </div>
       </div>
       <div class="callout" data-reveal>
         <span class="lbl">Before UIC — 2016–2023</span>
         <p>I worked at International Memorial, the human-rights society awarded the <strong>2022 Nobel Peace Prize</strong>. There I helped build a digital archival database documenting more than 100,000 individuals persecuted under Stalin — work that continues to shape my interest in archives, memory, and the politics of knowledge.</p>
       </div>
+    </div>
+    <div class="interests" data-reveal>
+      <span class="interest">Sociology of Knowledge</span>
+      <span class="interest">Organizational Sociology</span>
+      <span class="interest">Global &amp; Transnational Sociology</span>
+      <span class="interest">Sociology of Intellectuals</span>
+      <span class="interest">Sociology of Migration</span>
+      <span class="interest">Archives &amp; Memory</span>
     </div>
   </div>
 </section>
